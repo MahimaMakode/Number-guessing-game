@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.header{
+    width: 100%;
+    height: auto;
+}
+.nav-list{
+    width: 100%;
+    height: auto;
+    background-color: #00750e;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    color: white;
+    a{
+        text-decoration: none;
+    }
+}
+.my-name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    h1{
+        font-size: 30px;
+    }
+
+    p{
+        font-size: 25px;
+        background-color: white;
+        color: #00750e;
+        border-radius: 50%;
+        padding: 5px 8px;
+        font-weight: 999;
+        display: none;
+    }
+}
+.icon-list{
+    /* background-color: rgb(178, 119, 119); */
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    i{
+        font-size: 25px;
+        color: white;
+         transition: 0.8s ease;
+    }
+    i:hover{
+        background-color: white;
+        color: #00750e;
+        border-radius: 50%;
+        padding: 3px 4px;
+        
+    }
+}
+
+.game-section{
+    width: 100%;
+    height: 90%;
+    display:flex ;
+    align-items: center;
+    justify-content: center;
+    /* background-color: red; */
+}
+
+
+.game-box {
+    background: white;
+    padding: 30px;
+    width: 400px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #222;
+}
+p{
+    padding: 10px 0;
+    font-size: 18px;
+}
+#guess {
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;
+    margin: 10px 0;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+}
+
+.bottom-btn {
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+#submitBtn {
+    background: #00750e;
+    color: white;
+}
+
+#submitBtn:hover {
+    background: #00750eae;
+}
+
+.reset {
+    background-color: #e6e6e6;
+    margin-left: 4px;
+    i{
+        font-size: 16px;
+    }
+}
+
+.reset:hover {
+    background: #d4d4d4;
+}
+
+
+
+#output-area{
+    margin-top: 20px;
+    width: 100%;
+    height: auto;
+    text-transform:capitalize;
+    border-radius: 5px;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    p{
+        font-size: 18px;
+    }
+    /* padding: 10px; */
+
+}
+#stars{
+    display: none;
+}
+#message{
+      transition: opacity 0.4s ease;
+    opacity: 1;
+}
+
+
+
+
+@media (max-width: 992px) {
+    .nav-list {
+        padding: 15px 30px;
+    }
+
+    .icon-list {
+        width: 30%;
+    }
+
+    .game-box {
+        width: 380px;
+        padding: 25px;
+    }
+
+    #guess {
+        width: 60%;
+    }
+}
+
+/* Mobile Screens (max-width: 768px) */
+@media (max-width: 768px) {
+
+    .nav-list {
+        h1{
+            display: none;
+        }
+        p{
+            display: block;
+        }
+    }
+
+    .icon-list {
+        width: 30%;
+        gap: 5px;
+    }
+
+    .game-section {
+        padding: 20px 0;
+    }
+
+    .game-box {
+        width: 90%;
+        padding: 25px 20px;
+    }
+
+    #guess {
+        width: 70%;
+    }
+
+    #output-area p{
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+.icon-list {
+        width: 50%;
+       
+    }
+
+    .icon-list i {
+        font-size: 24px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .game-box {
+        width: 95%;
+        padding: 20px;
+    }
+
+    #guess {
+        width: 80%;
+        font-size: 15px;
+    }
+
+    button {
+        margin-top: 8px;
+        font-size: 14px;
+    }
+
+
+    #output-area p{
+        padding: 5px;
+        font-size: 15px;
+    }
+}

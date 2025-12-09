@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav">
+            <ul class="nav-list">
+                <div class="my-name">
+                    <h1>Mahima</h1>
+                    <p>M</p>
+                </div>
+                <div class="icon-list">
+                   <a href="https://github.com/MahimaMakode"> <i class="ri-github-fill"></i></a>
+                   <a href="https://www.linkedin.com/in/mahima-makode-8265b326b/"><i class="ri-linkedin-fill"></i></a>
+                   <a href="https://www.instagram.com/_design_era_01?igsh=MWtqcTg1cHFsamtpdg=="><i class="ri-instagram-fill"></i></a>
+                   <a href="https://x.com/"><i class="ri-twitter-fill"></i></a>
+                </div>
+            </ul>
+        </nav>
+    </header>
+    <section class="game-section">
+        <div class="game-box">
+            <h1>Number Guessing Game</h1>
+            <p>Guess a number between <b>1 and 100</b>:</p>
+
+            <input type="number" id="guess" placeholder="Enter number">
+
+            <div class="bottom-btn">
+                <button id="submitBtn">Submit Guess</button>
+                <button id="resetBtn" class="reset"><i class="ri-loop-left-line"></i></button>
+            </div>
+            <div id="output-area">
+
+                <p id="message"></p>
+                <p id="stars"></p>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+
+
+</body>
+
+
+</html>
